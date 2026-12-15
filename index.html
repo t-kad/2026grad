@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8b84e">
+<meta name="description" content="千葉県立国府台高校 3年5組から卒業生へ贈るメッセージ">
+<title>卒業おめでとう！｜3年5組</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: clamp(18px, 5vw, 48px);
+    color: #303d48;
+    background:
+        radial-gradient(circle at 10% 15%, rgb(255 255 255 / 80%) 0 3px, transparent 4px),
+        radial-gradient(circle at 88% 12%, rgb(255 255 255 / 65%) 0 4px, transparent 5px),
+        linear-gradient(145deg, #fff3d6 0%, #ffe2aa 45%, #f8b84e 100%);
+    background-size: 34px 34px, 48px 48px, auto;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    line-height: 1.8;
+}
+
+main {
+    display: grid;
+    min-height: calc(100vh - clamp(36px, 10vw, 96px));
+    place-items: center;
+}
+
+article {
+    position: relative;
+    width: min(100%, 720px);
+    overflow: hidden;
+    padding: clamp(42px, 8vw, 72px) clamp(24px, 8vw, 68px);
+    border: 7px solid #fff;
+    border-radius: 28px;
+    background: rgb(255 255 255 / 94%);
+    box-shadow: 0 18px 50px rgb(112 73 20 / 22%);
+    text-align: center;
+}
+
+article::before,
+article::after {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 18px solid rgb(248 184 78 / 18%);
+    border-radius: 50%;
+    content: "";
+}
+
+article::before {
+    top: -120px;
+    left: -90px;
+}
+
+article::after {
+    right: -100px;
+    bottom: -125px;
+}
+
+.decoration {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.decoration span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #f3a530;
+}
+
+.decoration span:nth-child(2) {
+    background: #e86f51;
+}
+
+.decoration span:nth-child(3) {
+    background: #3a8f85;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: #7c5b24;
+    font-size: clamp(.85rem, 2vw, 1rem);
+    font-weight: bold;
+    letter-spacing: .18em;
+}
+
+h1 {
+    margin: 0;
+    color: #263f55;
+    font-size: clamp(2.15rem, 8vw, 4.2rem);
+    line-height: 1.25;
+}
+
+.message {
+    margin: clamp(34px, 8vw, 58px) 0;
+    font-size: clamp(1.15rem, 4vw, 1.55rem);
+    font-weight: 600;
+    line-height: 2;
+}
+
+.message p {
+    margin: 8px 0;
+}
+
+.signature {
+    position: relative;
+    z-index: 1;
+    color: #5d5d5d;
+    font-size: clamp(.9rem, 2.5vw, 1.05rem);
+    line-height: 1.7;
+}
+
+.signature p {
+    margin: 4px 0;
+}
+
+.name {
+    color: #263f55;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 44px;
+    color: #a26d1f;
+    font-size: .78rem;
+    font-weight: bold;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+.footer span + span::before {
+    margin-right: 14px;
+    content: "•";
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 12px;
+    }
+
+    main {
+        min-height: calc(100vh - 24px);
+    }
+
+    article {
+        border-width: 5px;
+        border-radius: 22px;
+    }
+
+    .message br {
+        display: none;
+    }
+}
+</style>
+</head>
+<body>
+<main>
+    <article>
+        <div class="decoration" aria-hidden="true">
+            <span></span><span></span><span></span>
+        </div>
+        <p class="eyebrow">3年5組から</p>
+        <h1>卒業おめでとう！</h1>
+        <div class="message">
+            <p>これから人生楽しんで生きていこう。</p>
+            <p>やりたいことができるようにする努力は<br>ぜひ重ねてみてね。</p>
+        </div>
+        <div class="signature">
+            <p>千葉県立国府台高校　3年5組担任（情報科）</p>
+            <p class="name">門井貴聡</p>
+        </div>
+        <div class="footer" aria-hidden="true">
+            <span>Congratulations</span>
+            <span>2026</span>
+        </div>
+    </article>
+</main>
+</body>
+</html>
